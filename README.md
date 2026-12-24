@@ -1,8 +1,8 @@
 # Frostine
 
-Frostine is a browser-based Christmas gesture experience that combines a live webcam, MediaPipe hand tracking, and Three.js visual effects.
+Frostine is a browser-based Christmas gesture experience that transforms real-time hand movements into magical visual effects using a webcam, MediaPipe hand tracking, and Three.js.
 
-The landing page displays a reddish-pink Christmas theme. After activating the camera, hand gestures create snowfall, holographic snowflakes, particle bursts, and an animated "Merry Christmas" message.
+The landing page displays a reddish-pink Christmas theme. After activating the camera, supported hand gestures create snowfall, holographic snowflakes, particle bursts, and an animated "Merry Christmas" message.
 
 ## Features
 
